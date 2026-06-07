@@ -1,0 +1,56 @@
+﻿@model Assignment1_EventSignup.Models.Event
+
+<div class="container mt-4">
+    <h1>Manage Attendees – @Model.Title</h1>
+
+    @* Success message after signup *@
+    @if (ViewData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-info">
+            @ViewData["SuccessMessage"]
+        </div>
+    }
+
+    @* Signup Form *@
+    <div class="card p-4 mb-4">
+        <h4>Sign Up for @Model.Title</h4>
+
+        <form method="post" asp-controller="Event" asp-action="SignUp">
+            <input type="hidden" name="id" value="@Model.Id" />
+
+            <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" name="name" required />
+            </div>
+
+            <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email" required />
+            </div>
+
+            <button type="submit" class="btn btn-success">Sign Up</button>
+            <a asp-controller="Event" asp-action="Index" class="btn btn-secondary ms-2">
+                Back to Events
+            </a>
+        </form>
+    </div>
+
+    @* Attendees List *@
+    <h4>Current Attendees (@Model.Attendees.Count)</h4>
+
+    @if (Model.Attendees.Count == 0)
+    {
+        <p class="text-muted">No attendees yet.</p>
+    }
+    else
+    {
+        <ul class="list-group">
+            @foreach (var attendee in Model.Attendees)
+            {
+                <li class="list-group-item">
+                    <strong>@attendee.Name</strong> (@attendee.Email)
+                </li>
+            }
+        </ul>
+    }
+</div>

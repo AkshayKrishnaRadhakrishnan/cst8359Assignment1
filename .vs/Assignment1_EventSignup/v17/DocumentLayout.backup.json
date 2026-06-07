@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|c:\\users\\osiri\\source\\repos\\assignment1_eventsignup\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|c:\\users\\osiri\\source\\repos\\assignment1_eventsignup\\views\\event\\manageattendees.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|solutionrelative:views\\event\\manageattendees.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|c:\\users\\osiri\\source\\repos\\assignment1_eventsignup\\views\\event\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|solutionrelative:views\\event\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|c:\\users\\osiri\\source\\repos\\assignment1_eventsignup\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|c:\\users\\osiri\\source\\repos\\assignment1_eventsignup\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|c:\\users\\osiri\\source\\repos\\assignment1_eventsignup\\controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|solutionrelative:controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|c:\\users\\osiri\\source\\repos\\assignment1_eventsignup\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|solutionrelative:models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|c:\\users\\osiri\\source\\repos\\assignment1_eventsignup\\models\\attendee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6FE52041-FBD4-4E6A-B519-CA658774A0F1}|Assignment1_EventSignup.csproj|solutionrelative:models\\attendee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T05:33:29.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T05:28:29.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwDIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T05:26:52.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManageAttendees.cshtml",
+              "DocumentMoniker": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Views\\Event\\ManageAttendees.cshtml",
+              "RelativeDocumentMoniker": "Views\\Event\\ManageAttendees.cshtml",
+              "ToolTip": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Views\\Event\\ManageAttendees.cshtml",
+              "RelativeToolTip": "Views\\Event\\ManageAttendees.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T05:26:11.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Views\\Event\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Event\\Index.cshtml",
+              "ToolTip": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Views\\Event\\Index.cshtml",
+              "RelativeToolTip": "Views\\Event\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-07T05:25:04.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EventController.cs",
+              "DocumentMoniker": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Controllers\\EventController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EventController.cs",
+              "ToolTip": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Controllers\\EventController.cs",
+              "RelativeToolTip": "Controllers\\EventController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAmwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T05:21:49.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "Models\\Event.cs",
+              "ToolTip": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Models\\Event.cs",
+              "RelativeToolTip": "Models\\Event.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T05:21:14.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Attendee.cs",
+              "DocumentMoniker": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Models\\Attendee.cs",
+              "RelativeDocumentMoniker": "Models\\Attendee.cs",
+              "ToolTip": "C:\\Users\\osiri\\source\\repos\\Assignment1_EventSignup\\Models\\Attendee.cs",
+              "RelativeToolTip": "Models\\Attendee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T05:20:49.917Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
