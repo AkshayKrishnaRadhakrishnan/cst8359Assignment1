@@ -1,0 +1,106 @@
+﻿@model Assignment1_EventSignup.Models.Event
+@using Microsoft.AspNetCore.Identity
+@inject SignInManager<IdentityUser> SignInManager
+
+<div class="container mt-4">
+    <h1>@Model.Title</h1>
+
+    @if (!string.IsNullOrEmpty(Model.BannerUrl))
+    {
+        <img src="@Model.BannerUrl" alt="Banner" class="img-fluid mb-3" style="max-height:300px;" />
+    }
+
+    @* Organizer notification banner *@
+    @if (User.IsInRole("Organizer"))
+    {
+        <div id="organizerNotification" class="alert alert-warning d-none"></div>
+    }
+
+    @* Error message *@
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    <p><strong>Description:</strong> @Model.Description</p>
+    <p><strong>Date:</strong> @Model.Date.ToString("yyyy-MM-dd HH:mm")</p>
+    <p><strong>Location:</strong> @Model.Location</p>
+
+    @* Self register/unregister buttons *@
+    @if (SignInManager.IsSignedIn(User))
+    {
+        @if ((bool)ViewData["AlreadyRegistered"]!)
+        {
+            <form method="post" asp-controller="Event" asp-action="Unregister" asp-route-id="@Model.Id">
+                <button type="submit" class="btn btn-danger mb-3">Unregister from this Event</button>
+            </form>
+        }
+        else
+        {
+            <form method="post" asp-controller="Event" asp-action="Register" asp-route-id="@Model.Id">
+                <button type="submit" class="btn btn-success mb-3">Register for this Event</button>
+            </form>
+        }
+    }
+
+    <h3>Attendees (<span id="attendeeCount">@Model.Attendees.Count</span>)</h3>
+
+    @if (Model.Attendees.Count == 0)
+    {
+        <p class="text-muted" id="noAttendeesMsg">No attendees yet.</p>
+    }
+
+    <ul class="list-group mb-3" id="attendeeList">
+        @foreach (var a in Model.Attendees)
+        {
+            <li class="list-group-item">@a.Name (@a.Email)</li>
+        }
+    </ul>
+
+    @if (User.IsInRole("Organizer"))
+    {
+        <a asp-controller="Event" asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-secondary">Edit Event</a>
+        <a asp-controller="Attendee" asp-action="Index" asp-route-eventId="@Model.Id" class="btn btn-primary">Manage Attendees</a>
+    }
+
+    <a asp-controller="Event" asp-action="Index" class="btn btn-link">Back to List</a>
+</div>
+
+@section Scripts {
+    <script src="~/lib/microsoft/signalr/dist/browser/signalr.min.js"></script>
+    <script>
+        const eventId = @Model.Id;
+        const isOrganizer = @Json.Serialize(User.IsInRole("Organizer"));
+
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/eventHub")
+            .build();
+
+        // Listen for new attendee registrations
+        connection.on("AttendeeRegistered", (attendeeName, attendeeCount) => {
+            document.getElementById("attendeeCount").innerText = attendeeCount;
+
+            const noMsg = document.getElementById("noAttendeesMsg");
+            if (noMsg) noMsg.style.display = "none";
+
+            const list = document.getElementById("attendeeList");
+            const item = document.createElement("li");
+            item.className = "list-group-item";
+            item.innerText = attendeeName;
+            list.appendChild(item);
+        });
+
+        // Organizer private notification
+        if (isOrganizer) {
+            connection.on("OrganizerNotification", (message) => {
+                const banner = document.getElementById("organizerNotification");
+                banner.innerText = message;
+                banner.classList.remove("d-none");
+            });
+        }
+
+        connection.start().then(() => {
+            connection.invoke("JoinEventGroup", eventId.toString());
+        }).catch(err => console.error(err));
+    </script>
+}

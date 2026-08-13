@@ -1,0 +1,19 @@
+﻿@model Assignment1_EventSignup.Models.Attendee
+
+<div class="container mt-4">
+    <h1>Add Attendee - @ViewData["EventTitle"]</h1>
+
+    <form method="post" asp-controller="Attendee" asp-action="Create" asp-route-eventId="@ViewData["EventId"]">
+        <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input asp-for="Name" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input asp-for="Email" class="form-control" />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Create</button>
+        <a asp-controller="Attendee" asp-action="Index" asp-route-eventId="@ViewData["EventId"]" class="btn btn-link">Back</a>
+    </form>
+</div>

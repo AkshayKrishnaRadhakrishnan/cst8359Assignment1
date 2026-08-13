@@ -2,9 +2,13 @@
 
 <div class="container mt-4">
     <h1>Event Manager</h1>
-    <p class="text-muted">Select an event to manage attendees.</p>
 
-    <table class="table table-bordered table-hover mt-3">
+    @if (User.IsInRole("Organizer"))
+    {
+        <a asp-controller="Event" asp-action="Create" class="btn btn-primary mb-3">Create New Event</a>
+    }
+
+    <table class="table table-bordered table-hover">
         <thead class="table-dark">
             <tr>
                 <th>Title</th>
@@ -18,15 +22,19 @@
             {
                 <tr>
                     <td>@ev.Title</td>
-                    <td>@ev.Date.ToString("yyyy-MM-dd")</td>
+                    <td>@ev.Date.ToString("yyyy-MM-dd HH:mm")</td>
                     <td>@ev.Location</td>
                     <td>
-                        <a asp-controller="Event"
-                           asp-action="ManageAttendees"
-                           asp-route-id="@ev.Id"
-                           class="btn btn-primary btn-sm">
-                            Manage Attendees
-                        </a>
+                        <a asp-controller="Event" asp-action="Details" asp-route-id="@ev.Id">Details</a>
+                        @if (User.IsInRole("Organizer"))
+                        {
+                            <span> | </span>
+                            <a asp-controller="Event" asp-action="Edit" asp-route-id="@ev.Id">Edit</a>
+                            <span> | </span>
+                            <a asp-controller="Event" asp-action="Delete" asp-route-id="@ev.Id">Delete</a>
+                            <span> | </span>
+                            <a asp-controller="Attendee" asp-action="Index" asp-route-eventId="@ev.Id">Attendees</a>
+                        }
                     </td>
                 </tr>
             }

@@ -1,0 +1,31 @@
+﻿@model Assignment1_EventSignup.Models.Event
+
+<div class="container mt-4">
+    <h1>Create Event</h1>
+
+    <form method="post" enctype="multipart/form-data" asp-controller="Event" asp-action="Create">
+        <div class="mb-3">
+            <label class="form-label">Title</label>
+            <input asp-for="Title" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Description</label>
+            <textarea asp-for="Description" class="form-control"></textarea>
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Date</label>
+            <input asp-for="Date" type="datetime-local" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Location</label>
+            <input asp-for="Location" class="form-control" />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Banner Image</label>
+            <input type="file" name="bannerImage" class="form-control" accept="image/*" />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Create</button>
+        <a asp-controller="Event" asp-action="Index" class="btn btn-link">Back to List</a>
+    </form>
+</div>

@@ -1,0 +1,11 @@
+﻿@model Assignment1_EventSignup.Models.Attendee
+
+<div class="container mt-4">
+    <h1>Delete Attendee</h1>
+    <p>Are you sure you want to remove <strong>@Model.Name</strong>?</p>
+
+    <form method="post" asp-controller="Attendee" asp-action="DeleteConfirmed" asp-route-eventId="@ViewData["EventId"]" asp-route-id="@Model.Id">
+        <button type="submit" class="btn btn-danger">Yes, Delete</button>
+        <a asp-controller="Attendee" asp-action="Index" asp-route-eventId="@ViewData["EventId"]" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>

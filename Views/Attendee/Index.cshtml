@@ -1,0 +1,31 @@
+﻿@model List<Assignment1_EventSignup.Models.Attendee>
+
+<div class="container mt-4">
+    <h1>Manage Attendees - @ViewData["EventTitle"]</h1>
+
+    <a asp-controller="Attendee" asp-action="Create" asp-route-eventId="@ViewData["EventId"]" class="btn btn-primary mb-3">Add Attendee</a>
+    <a asp-controller="Event" asp-action="Details" asp-route-id="@ViewData["EventId"]" class="btn btn-link mb-3">Back to Event</a>
+
+    <table class="table table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var a in Model)
+            {
+                <tr>
+                    <td>@a.Name</td>
+                    <td>@a.Email</td>
+                    <td>
+                        <a asp-controller="Attendee" asp-action="Edit" asp-route-eventId="@ViewData["EventId"]" asp-route-id="@a.Id">Edit</a> |
+                        <a asp-controller="Attendee" asp-action="Delete" asp-route-eventId="@ViewData["EventId"]" asp-route-id="@a.Id">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
